@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MagicPen | Caneta que Apaga</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #6B73FF 0%, #000DFF 50%, #00D4FF 100%);
+        }
+        .pen-3d {
+            transform-style: preserve-3d;
+            transform: perspective(1000px) rotateY(-15deg) rotateX(10deg);
+            transition: all 0.5s ease;
+        }
+        .pen-3d:hover {
+            transform: perspective(1000px) rotateY(0deg) rotateX(0deg);
+        }
+        .feature-icon {
+            transition: all 0.3s ease;
+        }
+        .feature-card:hover .feature-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header/Navbar -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold text-xl mr-2">MP</div>
+                <span class="text-xl font-bold text-gray-800">MagicPen</span>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#features" class="text-gray-600 hover:text-blue-600 transition">Benefícios</a>
+                <a href="#how-it-works" class="text-gray-600 hover:text-blue-600 transition">Como Funciona</a>
+                <a href="#testimonials" class="text-gray-600 hover:text-blue-600 transition">Depoimentos</a>
+                <a href="#faq" class="text-gray-600 hover:text-blue-600 transition">Dúvidas</a>
+            </nav>
+            <button class="md:hidden text-gray-600">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-16 md:py-24">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">A Revolução na Sua Escrita</h1>
+                <p class="text-xl mb-8 opacity-90">A MagicPen é a primeira caneta escolar que permite apagar seus erros com facilidade, mantendo seu caderno sempre limpo e organizado.</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#buy" class="bg-white text-blue-600 font-bold py-3 px-8 rounded-full hover:bg-gray-100 transition duration-300 text-center shadow-lg transform hover:scale-105">Adquira já</a>
+                    <a href="#features" class="border-2 border-white text-white font-bold py-3 px-8 rounded-full hover:bg-white hover:bg-opacity-10 transition duration-300 text-center">Saiba Mais</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="pen-3d relative">
+                    <img src="logo.png" alt="MagicPen" class="w-full max-w-md rounded-xl shadow-2xl border-8 border-white">
+                    <div class="absolute -bottom-4 -right-4 bg-yellow-400 text-gray-900 font-bold px-4 py-2 rounded-full shadow-lg">NOVO!</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Por que escolher a MagicPen?</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="feature-card bg-gray-50 p-6 rounded-xl hover:shadow-lg transition duration-300">
+                    <div class="feature-icon w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mb-4">
+                        <i class="fas fa-eraser text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Apague seus erros</h3>
+                    <p class="text-gray-600">Esqueça os rabiscos no caderno! Com a MagicPen você pode apagar qualquer erro como se fosse a lápis, mas com a qualidade de tinta de caneta.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="feature-card bg-gray-50 p-6 rounded-xl hover:shadow-lg transition duration-300">
+                    <div class="feature-icon w-14 h-14 bg-purple-100 rounded-full flex items-center justify-center text-purple-600 mb-4">
+                        <i class="fas fa-book text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Cadernos impecáveis</h3>
+                    <p class="text-gray-600">Mantenha seus cadernos sempre organizados e limpos, perfeitos para revisões antes das provas e para impressionar seus professores.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="feature-card bg-gray-50 p-6 rounded-xl hover:shadow-lg transition duration-300">
+                    <div class="feature-icon w-14 h-14 bg-green-100 rounded-full flex items-center justify-center text-green-600 mb-4">
+                        <i class="fas fa-bolt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Escrita rápida</h3>
+                    <p class="text-gray-600">Ponta ultra suave que desliza no papel, permitindo que você escreva mais rápido durante as aulas sem se preocupar com borrões.</p>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="feature-card bg-gray-50 p-6 rounded-xl hover:shadow-lg transition duration-300">
+                    <div class="feature-icon w-14 h-14 bg-red-100 rounded-full flex items-center justify-center text-red-600 mb-4">
+                        <i class="fas fa-palette text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Cor azul</h3>
+                    <p class="text-gray-600">Tinta azul intensa que garante destaque e ótima legibilidade nos seus estudos.</p>
+                </div>
+                
+                <!-- Feature 5 -->
+                <div class="feature-card bg-gray-50 p-6 rounded-xl hover:shadow-lg transition duration-300">
+                    <div class="feature-icon w-14 h-14 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 mb-4">
+                        <i class="fas fa-recycle text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Recarregável</h3>
+                    <p class="text-gray-600">Sistema de recarga econômico - compre apenas os refis quando a tinta acabar, ajudando o planeta e seu bolso.</p>
+                </div>
+                
+                <!-- Feature 6 -->
+                <div class="feature-card bg-gray-50 p-6 rounded-xl hover:shadow-lg transition duration-300">
+                    <div class="feature-icon w-14 h-14 bg-pink-100 rounded-full flex items-center justify-center text-pink-600 mb-4">
+                        <i class="fas fa-gem text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Design premium</h3>
+                    <p class="text-gray-600">Corpo ergonômico com grip antiderrapante para maior conforto durante longos períodos de escrita.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Como a MagicPen funciona?</h2>
+            
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <img src="imagem.png" alt="MagicPen in action" class="rounded-lg shadow-md w-full max-w-md mx-auto">
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <div class="mb-8">
+                        <div class="flex items-start mb-4">
+                            <div class="bg-blue-600 text-white rounded-full w-8 h-8 flex items-center justify-center mr-4 flex-shrink-0">1</div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2 text-gray-800">Escreva normalmente</h3>
+                                <p class="text-gray-600">Use a MagicPen como qualquer outra caneta - a tinta especial seca rapidamente sem borrar.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start mb-4">
+                            <div class="bg-blue-600 text-white rounded-full w-8 h-8 flex items-center justify-center mr-4 flex-shrink-0">2</div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2 text-gray-800">Apague quando precisar</h3>
+                                <p class="text-gray-600">Use a borracha especial na ponta da caneta para apagar erros sem danificar o papel.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-blue-600 text-white rounded-full w-8 h-8 flex items-center justify-center mr-4 flex-shrink-0">3</div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2 text-gray-800">Reescreva quantas vezes quiser</h3>
+                                <p class="text-gray-600">O mesmo local pode ser reescrito diversas vezes sem perder qualidade.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">O que estão dizendo sobre a MagicPen</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 mr-4">
+                            <i class="fas fa-user-graduate text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Ana</h4>
+                            <p class="text-sm text-gray-500">Estudante</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Minhas anotações ficaram muito mais organizadas desde que comecei a usar a MagicPen. Agora posso corrigir erros sem precisar rabiscar o caderno!"</p>
+                    <div class="flex mt-3 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center text-purple-600 mr-4">
+                            <i class="fas fa-user-tie text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">João Pedro</h4>
+                            <p class="text-sm text-gray-500">Estudante</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Recomendo a MagicPen para todos. A qualidade da escrita é excelente e os trabalhos ficam muito mais apresentáveis."</p>
+                    <div class="flex mt-3 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center text-green-600 mr-4">
+                            <i class="fas fa-user-astronaut text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Rafael</h4>
+                            <p class="text-sm text-gray-500">Estudante</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Economizei tanto tempo nas aulas! Antes ficava riscando erros ou perdendo tempo com corretivo. Agora é só apagar e corrigir na hora."</p>
+                    <div class="flex mt-3 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="buy" class="py-16 bg-blue-600 text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4">Adquira sua MagicPen hoje!</h2>
+            <p class="text-center text-blue-100 mb-12 max-w-2xl mx-auto">Escolha o kit perfeito para suas necessidades escolares e aproveite nossa promoção de lançamento.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Basic Kit -->
+                <div class="bg-white text-gray-800 rounded-xl overflow-hidden shadow-lg transform hover:scale-105 transition duration-300">
+                    <div class="bg-blue-500 text-white py-4 px-6">
+                        <h3 class="font-bold text-xl">Kit Básico</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-4xl font-bold mb-4">R$ 33,90</div>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                <span>1 MagicPen (cor azul)</span>
+                            </li>
+                        </ul>
+                        <a href="#faq" class="block bg-blue-600 hover:bg-blue-700 text-white text-center font-bold py-3 px-6 rounded-full transition duration-300">Comprar Agora</a>
+                    </div>
+                </div>
+                
+                <!-- Popular Kit -->
+                <div class="bg-white text-gray-800 rounded-xl overflow-hidden shadow-lg transform hover:scale-105 transition duration-300 relative">
+                    <div class="absolute top-0 right-0 bg-yellow-400 text-gray-900 text-xs font-bold px-3 py-1 rounded-bl-lg">MAIS VENDIDO</div>
+                    <div class="bg-blue-700 text-white py-4 px-6">
+                        <h3 class="font-bold text-xl">Kit Estudante</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-4xl font-bold mb-4">R$ 109,90</div>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                <span>3 MagicPens (azul)</span>
+                            </li>
+                        </ul>
+                        <a href="#faq" class="block bg-blue-700 hover:bg-blue-800 text-white text-center font-bold py-3 px-6 rounded-full transition duration-300">Comprar Agora</a>
+                    </div>
+                </div>
+                
+                <!-- Premium Kit -->
+                <div class="bg-white text-gray-800 rounded-xl overflow-hidden shadow-lg transform hover:scale-105 transition duration-300">
+                    <div class="bg-blue-800 text-white py-4 px-6">
+                        <h3 class="font-bold text-xl">Kit Premium</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-4xl font-bold mb-4">R$ 175,90</div>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                <span>5 MagicPens (azul)</span>
+                            </li>
+                        </ul>
+                        <a href="#faq" class="block bg-blue-800 hover:bg-blue-900 text-white text-center font-bold py-3 px-6 rounded-full transition duration-300">Comprar Agora</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4 max-w-3xl">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Perguntas Frequentes</h2>
+            
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-6 flex justify-between items-center">
+                        <span class="font-bold text-gray-800">A tinta realmente apaga completamente?</span>
+                        <i class="fas fa-chevron-down text-blue-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-600">Sim! Nossa tinta especial foi desenvolvida para ser completamente removida com a borracha exclusiva da MagicPen, deixando o papel limpo como novo.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-6 flex justify-between items-center">
+                        <span class="font-bold text-gray-800">Posso usar a MagicPen em provas?</span>
+                        <i class="fas fa-chevron-down text-blue-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-600">A maioria das escolas permite, pois a escrita final permanece permanente após secar completamente (cerca de 24 horas). Recomendamos verificar com seu professor antes.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-6 flex justify-between items-center">
+                        <span class="font-bold text-gray-800">Quanto tempo dura a borracha?</span>
+                        <i class="fas fa-chevron-down text-blue-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-600">Cada borracha dura em média 5-10 meses com uso escolar normal. Ou seja, tudo depende do seu uso.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-6 flex justify-between items-center">
+                        <span class="font-bold text-gray-800">Consigo personalizar a quantidade que quero comprar?</span>
+                        <i class="fas fa-chevron-down text-blue-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-600">Com toda certeza, basta nos chamar no WhatsApp, e fazer seu pedido!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-gray-800 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-6">Pronto para transformar sua experiência escolar?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto text-gray-300">Junte-se a centenas de estudantes que já descobriram a praticidade da MagicPen.</p>
+            <a href="https://wa.me/5511943902900" target="_blank" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-12 rounded-full transition duration-300 shadow-lg transform hover:scale-105">Adquirir uma MagicPen!</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold text-xl mr-2">MP</div>
+                        <span class="text-xl font-bold text-white">MagicPen</span>
+                    </div>
+                    <p class="mb-4">A caneta revolucionária que vai transformar sua maneira de estudar.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.instagram.com/ceomelo_" class="text-gray-400 hover:text-white transition"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="https://www.tiktok.com/@ceomelo_" class="text-gray-400 hover:text-white transition"><i class="fab fa-tiktok text-xl"></i></a>
+                        <a href="" class="text-gray-400 hover:text-white transition"><i class="fab fa-whatsapp text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-bold mb-4">Contato</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2"></i>
+                            <span>alexandremmelo01@gmail.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-2"></i>
+                            <span>(11) 94390-2900</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2"></i>
+                            <span>São Paulo - SP</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-800 text-center text-sm">
+                <p>&copy; 2025 | MagicPen | Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ toggle functionality
+        document.querySelectorAll('.faq-toggle').forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                content.classList.toggle('hidden');
+                icon.classList.toggle('fa-chevron-down');
+                icon.classList.toggle('fa-chevron-up');
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
